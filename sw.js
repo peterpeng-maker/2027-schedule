@@ -1,5 +1,5 @@
 // Service Worker for 2027 Outreach Schedule
-const CACHE_NAME = "outreach-schedule-2027-v13";
+const CACHE_NAME = "outreach-schedule-2027-v15";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
@@ -8,7 +8,9 @@ const ASSETS_TO_CACHE = [
   "./events-data.js",
   "./2027_Outreach_Schedule_Template.csv",
   "./manifest.json",
-  "./icon.svg"
+  "./icon-192.png",
+  "./icon-512.png",
+  "./apple-touch-icon.png"
 ];
 
 // Install event - caching shell assets & skip waiting immediately
